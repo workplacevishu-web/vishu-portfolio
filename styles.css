@@ -1130,3 +1130,28 @@ html body .case-feature .case-gallery img:first-child {
   }
 }
 
+
+/* DESKTOP ONLY — SEO IMAGE SIZE FIX */
+@media (min-width: 768px) {
+  html body .case-feature .case-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-content: start !important;
+    align-items: start !important;
+    gap: 14px !important;
+  }
+
+  html body .case-feature .case-gallery img {
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 0 !important;
+    max-height: 190px !important;
+    object-fit: contain !important;
+    grid-column: auto !important;
+  }
+
+  html body .case-feature .case-gallery img:first-child {
+    grid-column: span 2 !important;
+    height: 230px !important;
+    max-height: 230px !important;
+  }
+}
